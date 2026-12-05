@@ -4,6 +4,12 @@
 
 Aplikasi web interaktif untuk membandingkan performa **Random Forest** dan **Decision Tree** dalam memprediksi status kelulusan siswa, menggunakan dataset **Student Performance** (`student-mat.csv`) dari UCI Machine Learning Repository.
 
+## Link Aplikasi (Online)
+
+**https://uas-student-performance.streamlit.app/**
+
+Aplikasi sudah dideploy di Streamlit Community Cloud dan dapat dibuka langsung tanpa instalasi. Cocok digunakan saat presentasi UAS.
+
 ---
 
 ## 1. Ringkasan Proyek
@@ -49,7 +55,7 @@ Default Project/
 
 ### Prasyarat
 
-- Python **3.10+** (diuji pada Python 3.14)
+- Python **3.11+** (diuji pada Python 3.12 dan 3.14)
 - Koneksi internet saat pertama kali menjalankan pelatihan (untuk mengunduh dataset)
 
 ### Langkah di Windows PowerShell
@@ -184,3 +190,18 @@ Sitasi akademik:
 - Evaluasi menggunakan satu pembagian data uji (`random_state=42`) dan belum diuji signifikansi statistik.
 - Hasil simulasi bersifat edukatif dan tidak menggantikan asesmen guru atau sekolah.
 - Dataset berasal dari dua sekolah di Portugal, sehingga generalisasi ke populasi lain perlu dilakukan dengan hati-hati.
+
+---
+
+## 8. Deployment
+
+| Item | Keterangan |
+|---|---|
+| Platform | Streamlit Community Cloud |
+| URL aplikasi | <https://uas-student-performance.streamlit.app/> |
+| Repositori GitHub | <https://github.com/111202415628-sketch/uas-student-performance> |
+| Branch | `main` |
+| Entry point | `app.py` |
+| Python | 3.12 (dipin melalui `requirements.txt`) |
+
+Aplikasi akan otomatis diperbarui setiap kali ada push baru ke branch `main`. Jika aplikasi sedang tidur (sleep) karena tidak diakses lama, cukup buka URL-nya dan tunggu beberapa detik hingga aktif kembali.
